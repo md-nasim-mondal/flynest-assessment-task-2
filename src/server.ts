@@ -8,7 +8,9 @@ let server: Server;
 async function main() {
   try {
     server = app.listen(config.PORT, () => {
-      console.log(`🚀 STC Assessment Server is running on port ${config.PORT}`);
+      console.log(
+        `🚀 School Management Server is running on port ${config.PORT}`,
+      );
     });
 
     // Optional: Seed Super Admin
