@@ -2,6 +2,10 @@
 
 A Mini School Management API built with **ExpressJS**, **TypeScript**, **Prisma ORM**, and **PostgreSQL**. This project manages Users (Admins, Teachers, Students), Classes, and Student Enrollments with JWT Authentication and Role-based Access Control.
 
+## 🚀 Live Demo
+
+[https://flynest-assessment-task-2.vercel.app](https://flynest-assessment-task-2.vercel.app)
+
 ## 🚀 Tech Stack
 
 - **Framework**: ExpressJS (TypeScript)
