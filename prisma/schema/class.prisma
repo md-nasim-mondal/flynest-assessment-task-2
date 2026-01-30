@@ -7,4 +7,5 @@ model Class {
     students  Student[]
 
     @@map("classes")
+    @@schema("flynest_task_2")
 }

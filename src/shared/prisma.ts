@@ -2,8 +2,15 @@ import { PrismaClient } from "@prisma/client";
 import { Pool } from "pg";
 import { PrismaPg } from "@prisma/adapter-pg";
 
+
+if (!process.env.DIRECT_URL && !process.env.DATABASE_URL) {
+      throw new Error('Database connection string (DIRECT_URL/DATABASE_URL) is not defined');
+    }
+
 // Create PostgreSQL connection pool
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const pool = new Pool({ connectionString: process.env.DIRECT_URL || process.env.DATABASE_URL });
+
+
 const adapter = new PrismaPg(pool);
 
 export const prisma = new PrismaClient({

@@ -9,10 +9,13 @@ model User {
     student   Student?
 
     @@map("users")
+    @@schema("flynest_task_2")
 }
 
 enum UserRole {
     ADMIN
     TEACHER
     STUDENT
+
+    @@schema("flynest_task_2")
 }

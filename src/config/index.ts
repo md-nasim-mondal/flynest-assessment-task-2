@@ -5,7 +5,7 @@ dotenv.config({ path: path.join(process.cwd(), ".env") });
 
 interface EnvConfig {
   NODE_ENV: "development" | "production";
-  PORT: string;
+  PORT?: string;
   DATABASE_URL: string;
   CLIENT_URL: string;
   bcrypt: {
@@ -22,7 +22,6 @@ interface EnvConfig {
 const loadEnvVariables = (): EnvConfig => {
   const requiredEnvVariables: string[] = [
     "NODE_ENV",
-    "PORT",
     "CLIENT_URL",
     "DATABASE_URL",
     "SALT_ROUND",

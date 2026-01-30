@@ -12,4 +12,6 @@ model Student {
     @@index([classId])
     @@index([userId])
     @@map("students")
+    
+    @@schema("flynest_task_2")
 }
