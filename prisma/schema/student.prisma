@@ -1,0 +1,15 @@
+model Student {
+    id        String   @id @default(uuid())
+    name      String
+    age       Int
+    userId    String?  @unique
+    user      User?    @relation(fields: [userId], references: [id])
+    classId   String?
+    class     Class?   @relation(fields: [classId], references: [id])
+    createdAt DateTime @default(now())
+    updatedAt DateTime @updatedAt
+
+    @@index([classId])
+    @@index([userId])
+    @@map("students")
+}
